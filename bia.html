@@ -1369,4 +1369,24 @@ body{
 })();
 </script>
 <!-- END BIA REAL SCREEN GALLERY JS -->
+
+<script>
+/* Statistiques privées de la page officielle BIA :
+   uniquement un compteur agrégé (jour, heure, pays déduit par le serveur,
+   type d'appareil). Aucun cookie, identifiant ou adresse IP n'est envoyé. */
+(function suivreVisiteBia(){
+  var ua=navigator.userAgent||"";
+  var appareil=/iPad|Tablet/i.test(ua)?"tablette":/Mobi|Android|iPhone|iPod/i.test(ua)?"mobile":/TV|SmartTV/i.test(ua)?"television":"ordinateur";
+  var corps=JSON.stringify({appareil:appareil});
+  var url="https://app.khalam.app/api/site-analytics";
+  try{
+    if(navigator.sendBeacon){
+      navigator.sendBeacon(url,new Blob([corps],{type:"text/plain;charset=UTF-8"}));
+    }else{
+      fetch(url,{method:"POST",mode:"cors",keepalive:true,headers:{"content-type":"text/plain;charset=UTF-8"},body:corps}).catch(function(){});
+    }
+  }catch(_){}
+})();
+</script>
+
 </body></html>
