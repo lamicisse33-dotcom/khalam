@@ -1377,7 +1377,8 @@ body{
 (function suivreVisiteBia(){
   var ua=navigator.userAgent||"";
   var appareil=/iPad|Tablet/i.test(ua)?"tablette":/Mobi|Android|iPhone|iPod/i.test(ua)?"mobile":/TV|SmartTV/i.test(ua)?"television":"ordinateur";
-  var corps=JSON.stringify({appareil:appareil});
+  var fuseau="";try{fuseau=Intl.DateTimeFormat().resolvedOptions().timeZone||"";}catch(_){}
+  var corps=JSON.stringify({appareil:appareil,fuseau:fuseau});
   var url="https://app.khalam.app/api/site-analytics";
   try{
     if(navigator.sendBeacon){
