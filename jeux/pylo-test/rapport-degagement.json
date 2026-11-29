@@ -1,0 +1,2905 @@
+{
+  "seed": 41329,
+  "rows": [
+    {
+      "mode": "base",
+      "first": 1,
+      "winner": 1,
+      "turns": 20,
+      "captures": 4,
+      "escapes": 0,
+      "blocked": 27,
+      "total": 109,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "base",
+      "first": 2,
+      "winner": 2,
+      "turns": 20,
+      "captures": 4,
+      "escapes": 0,
+      "blocked": 27,
+      "total": 109,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A7",
+          "to": "B8",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "base",
+      "first": 1,
+      "winner": 2,
+      "turns": 23,
+      "captures": 6,
+      "escapes": 0,
+      "blocked": 24,
+      "total": 109,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "E4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H3",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "F4",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "E4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B6",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A5",
+          "to": "A7",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "A7",
+          "to": "C5",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G6",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "base",
+      "first": 2,
+      "winner": 2,
+      "turns": 20,
+      "captures": 5,
+      "escapes": 0,
+      "blocked": 23,
+      "total": 100,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "E5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H6",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "F5",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "E5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B3",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "A4",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A7",
+          "to": "A5",
+          "escape": false,
+          "taken": 8
+        }
+      ]
+    },
+    {
+      "mode": "orthogonal",
+      "first": 1,
+      "winner": 1,
+      "turns": 22,
+      "captures": 6,
+      "escapes": 0,
+      "blocked": 0,
+      "total": 105,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H2",
+          "to": "H4",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H4",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "A4",
+          "to": "A2",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "orthogonal",
+      "first": 2,
+      "winner": 2,
+      "turns": 22,
+      "captures": 6,
+      "escapes": 0,
+      "blocked": 0,
+      "total": 105,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H7",
+          "to": "H5",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H5",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "A5",
+          "to": "A7",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A7",
+          "to": "A6",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "orthogonal",
+      "first": 1,
+      "winner": 1,
+      "turns": 58,
+      "captures": 7,
+      "escapes": 5,
+      "blocked": 0,
+      "total": 274,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "E5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B3",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "E5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G3",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H6",
+          "to": "H7",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "H3",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "A7",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B6",
+          "to": "A6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A7",
+          "to": "B7",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F1",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A7",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F1",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B7",
+          "to": "D5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "E3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "D2",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "C1",
+          "to": "D1",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "D2",
+          "to": "E1",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G6",
+          "to": "G7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H7",
+          "to": "H8",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "G7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "D3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "E2",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "C2",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "F8",
+          "escape": false,
+          "taken": 6
+        },
+        {
+          "from": "E2",
+          "to": "G4",
+          "escape": false,
+          "taken": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "G2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "B3",
+          "to": "A4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "E1",
+          "to": "F2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A4",
+          "to": "A5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A5",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "orthogonal",
+      "first": 2,
+      "winner": 1,
+      "turns": 57,
+      "captures": 6,
+      "escapes": 4,
+      "blocked": 0,
+      "total": 276,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "E4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B6",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "E4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G6",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H3",
+          "to": "H2",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "H6",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "A2",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B3",
+          "to": "A3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A2",
+          "to": "B2",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "C1",
+          "to": "C2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A2",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "C2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C8",
+          "to": "B8",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "C2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B8",
+          "to": "B7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "C2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B2",
+          "to": "D4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "E6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "D7",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D7",
+          "to": "E8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D4",
+          "to": "F2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G3",
+          "to": "E1",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "E8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "H5",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "F4",
+          "to": "D6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "E7",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "C7",
+          "to": "D6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H5",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D6",
+          "to": "D5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "E7",
+          "to": "D8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D5",
+          "to": "D4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B7",
+          "to": "B8",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "diagonal",
+      "first": 1,
+      "winner": 2,
+      "turns": 31,
+      "captures": 3,
+      "escapes": 0,
+      "blocked": 0,
+      "total": 154,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B6",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B3",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H3",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "E3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G6",
+          "to": "G7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A4",
+          "to": "A3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "E3",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "B2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G7",
+          "to": "H8",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "diagonal",
+      "first": 2,
+      "winner": 2,
+      "turns": 34,
+      "captures": 3,
+      "escapes": 0,
+      "blocked": 0,
+      "total": 167,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B3",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B6",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C1",
+          "to": "C2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H6",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C1",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C1",
+          "to": "C2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "E6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A5",
+          "to": "A6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "E6",
+          "to": "C8",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G6",
+          "to": "G7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A4",
+          "to": "A3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C1",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "B2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "diagonal",
+      "first": 1,
+      "winner": 1,
+      "turns": 20,
+      "captures": 4,
+      "escapes": 0,
+      "blocked": 0,
+      "total": 106,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "diagonal",
+      "first": 2,
+      "winner": 2,
+      "turns": 20,
+      "captures": 4,
+      "escapes": 0,
+      "blocked": 0,
+      "total": 106,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "all",
+      "first": 1,
+      "winner": 1,
+      "turns": 24,
+      "captures": 4,
+      "escapes": 0,
+      "blocked": 0,
+      "total": 119,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "E5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A4",
+          "to": "A2",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "A2",
+          "to": "C4",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A5",
+          "to": "A6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "E6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A6",
+          "to": "B7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B6",
+          "to": "A6",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "all",
+      "first": 2,
+      "winner": 2,
+      "turns": 24,
+      "captures": 4,
+      "escapes": 0,
+      "blocked": 0,
+      "total": 119,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "E4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "escape": false,
+          "taken": 4
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A5",
+          "to": "A7",
+          "escape": false,
+          "taken": 8
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "A7",
+          "to": "C5",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C1",
+          "to": "C2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A4",
+          "to": "A3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "E3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A3",
+          "to": "B2",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "all",
+      "first": 1,
+      "winner": 2,
+      "turns": 23,
+      "captures": 4,
+      "escapes": 1,
+      "blocked": 0,
+      "total": 119,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "H6",
+          "to": "H5",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "H3",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "F5",
+          "to": "D3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H7",
+          "to": "H6",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    },
+    {
+      "mode": "all",
+      "first": 2,
+      "winner": 1,
+      "turns": 23,
+      "captures": 4,
+      "escapes": 1,
+      "blocked": 0,
+      "total": 119,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "escape": false,
+          "taken": 3
+        },
+        {
+          "from": "H3",
+          "to": "H4",
+          "escape": true,
+          "taken": 0
+        },
+        {
+          "from": "H6",
+          "to": "F4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "escape": false,
+          "taken": 7
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "escape": false,
+          "taken": 0
+        },
+        {
+          "from": "C4",
+          "to": "A6",
+          "escape": false,
+          "taken": 0
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "mode": "base",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 3,
+      "turns": 20.75,
+      "captures": 4.75,
+      "escapes": 0,
+      "blockedPct": 23.653395784543324,
+      "depth": 2
+    },
+    {
+      "mode": "orthogonal",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 3,
+      "turns": 39.75,
+      "captures": 6.25,
+      "escapes": 9,
+      "blockedPct": 0,
+      "depth": 2
+    },
+    {
+      "mode": "diagonal",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 3,
+      "turns": 26.25,
+      "captures": 3.5,
+      "escapes": 0,
+      "blockedPct": 0,
+      "depth": 2
+    },
+    {
+      "mode": "all",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 2,
+      "turns": 23.5,
+      "captures": 4,
+      "escapes": 2,
+      "blockedPct": 0,
+      "depth": 2
+    }
+  ]
+}
