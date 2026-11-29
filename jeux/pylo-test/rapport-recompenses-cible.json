@@ -1,0 +1,113 @@
+{
+  "description": "Position construite, capture de soldat imposée en ouverture pour vérifier la promotion; quatre parties par portée, immunité activée dans deux",
+  "rows": [
+    {
+      "range": 0,
+      "j": 0,
+      "options": 0,
+      "jumps": 0,
+      "captures": 3,
+      "turns": 66,
+      "winner": 0
+    },
+    {
+      "range": 0,
+      "j": 1,
+      "options": 0,
+      "jumps": 0,
+      "captures": 4,
+      "turns": 20,
+      "winner": 1
+    },
+    {
+      "range": 0,
+      "j": 2,
+      "options": 0,
+      "jumps": 0,
+      "captures": 3,
+      "turns": 66,
+      "winner": 0
+    },
+    {
+      "range": 0,
+      "j": 3,
+      "options": 0,
+      "jumps": 0,
+      "captures": 4,
+      "turns": 20,
+      "winner": 1
+    },
+    {
+      "range": 3,
+      "j": 0,
+      "options": 3,
+      "jumps": 0,
+      "captures": 3,
+      "turns": 66,
+      "winner": 0
+    },
+    {
+      "range": 3,
+      "j": 1,
+      "options": 3,
+      "jumps": 0,
+      "captures": 4,
+      "turns": 20,
+      "winner": 1
+    },
+    {
+      "range": 3,
+      "j": 2,
+      "options": 3,
+      "jumps": 0,
+      "captures": 3,
+      "turns": 66,
+      "winner": 0
+    },
+    {
+      "range": 3,
+      "j": 3,
+      "options": 3,
+      "jumps": 0,
+      "captures": 4,
+      "turns": 20,
+      "winner": 1
+    },
+    {
+      "range": 4,
+      "j": 0,
+      "options": 6,
+      "jumps": 0,
+      "captures": 3,
+      "turns": 66,
+      "winner": 0
+    },
+    {
+      "range": 4,
+      "j": 1,
+      "options": 6,
+      "jumps": 0,
+      "captures": 4,
+      "turns": 20,
+      "winner": 1
+    },
+    {
+      "range": 4,
+      "j": 2,
+      "options": 6,
+      "jumps": 0,
+      "captures": 3,
+      "turns": 66,
+      "winner": 0
+    },
+    {
+      "range": 4,
+      "j": 3,
+      "options": 6,
+      "jumps": 0,
+      "captures": 4,
+      "turns": 20,
+      "winner": 1
+    }
+  ]
+}
