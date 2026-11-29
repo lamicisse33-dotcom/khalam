@@ -1,0 +1,4966 @@
+{
+  "seed": 62719,
+  "configs": [
+    {
+      "id": "base"
+    },
+    {
+      "id": "saut3",
+      "range": 3
+    },
+    {
+      "id": "saut4",
+      "range": 4
+    },
+    {
+      "id": "immunite",
+      "immunity": true
+    },
+    {
+      "id": "saut3+immunite",
+      "range": 3,
+      "immunity": true
+    },
+    {
+      "id": "saut4+immunite",
+      "range": 4,
+      "immunity": true
+    }
+  ],
+  "rows": [
+    {
+      "id": "base",
+      "first": 1,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 22,
+      "captures": 6,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A5",
+          "to": "A7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "C5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "A4",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A4",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "first": 2,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 22,
+      "captures": 7,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A4",
+          "to": "A2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "C4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "A5",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A5",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "first": 1,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 23,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "E5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "A5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "E3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 23,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "E4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "A4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "E6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut3",
+      "first": 1,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 22,
+      "captures": 6,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A5",
+          "to": "A7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "C5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "A4",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A4",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut3",
+      "first": 2,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 22,
+      "captures": 7,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A4",
+          "to": "A2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "C4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "A5",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A5",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut3",
+      "first": 1,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 23,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "E5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "A5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "E3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut3",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 23,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "E4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "A4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "E6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut4",
+      "first": 1,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 22,
+      "captures": 6,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "A5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A5",
+          "to": "A7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "C5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "A4",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A4",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut4",
+      "first": 2,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 22,
+      "captures": 7,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "A4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A4",
+          "to": "A2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "C4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "A5",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A5",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut4",
+      "first": 1,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 23,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "E5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "A5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "E3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut4",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 23,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "E4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E4",
+          "to": "F5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "H2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "H7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "A4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "E6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "E6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "immunite",
+      "first": 1,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 26,
+      "captures": 3,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 17,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 41,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H3",
+          "to": "F1",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G8",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "H6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G8",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": 14,
+          "depth": 2
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "immunite",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 29,
+      "captures": 3,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 41,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 17,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "F8",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B3",
+          "to": "B2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "H3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": 14,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "immunite",
+      "first": 1,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 21,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 22,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 46,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 42,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "immunite",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 21,
+      "captures": 5,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 46,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 22,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 18,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut3+immunite",
+      "first": 1,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 26,
+      "captures": 3,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 17,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 41,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H3",
+          "to": "F1",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G8",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "H6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G8",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": 14,
+          "depth": 2
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut3+immunite",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 29,
+      "captures": 3,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 41,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 17,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "F8",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B3",
+          "to": "B2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "H3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": 14,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut3+immunite",
+      "first": 1,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 21,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 22,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 46,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 42,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut3+immunite",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 21,
+      "captures": 5,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 46,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 22,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 18,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut4+immunite",
+      "first": 1,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 26,
+      "captures": 3,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 0,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 17,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 41,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H3",
+          "to": "F1",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "G8",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "H6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G8",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": 14,
+          "depth": 2
+        },
+        {
+          "from": "C8",
+          "to": "C7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut4+immunite",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 29,
+      "captures": 3,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "A7",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A2",
+          "to": "B3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 41,
+          "depth": 2
+        },
+        {
+          "from": "A7",
+          "to": "B6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 17,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "F8",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A3",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B3",
+          "to": "B2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "F4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "A6",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "H3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H6",
+          "to": "G7",
+          "taken": 0,
+          "longJump": false,
+          "shield": 14,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut4+immunite",
+      "first": 1,
+      "winner": 2,
+      "reason": "conquest",
+      "turns": 21,
+      "captures": 4,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F1",
+          "to": "F2",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 22,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 46,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "B5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "D4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 42,
+          "depth": 2
+        },
+        {
+          "from": "G6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "id": "saut4+immunite",
+      "first": 2,
+      "winner": 1,
+      "reason": "conquest",
+      "turns": 21,
+      "captures": 5,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 3,
+      "prevented": 1,
+      "depth": 2,
+      "trace": [
+        {
+          "from": "F7",
+          "to": "F6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F2",
+          "to": "F3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F6",
+          "to": "G5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C2",
+          "to": "C3",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G5",
+          "to": "H4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F3",
+          "to": "G4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H4",
+          "to": "H2",
+          "taken": 4,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "G4",
+          "to": "H5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F8",
+          "to": "F7",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H5",
+          "to": "H7",
+          "taken": 8,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H2",
+          "to": "F4",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "H7",
+          "to": "F5",
+          "taken": 7,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "F4",
+          "to": "G3",
+          "taken": 0,
+          "longJump": false,
+          "shield": 46,
+          "depth": 2
+        },
+        {
+          "from": "F5",
+          "to": "G6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 22,
+          "depth": 2
+        },
+        {
+          "from": "C7",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C3",
+          "to": "B4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C6",
+          "to": "D5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "B4",
+          "to": "C5",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "D5",
+          "to": "C4",
+          "taken": 0,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        },
+        {
+          "from": "C5",
+          "to": "C6",
+          "taken": 0,
+          "longJump": false,
+          "shield": 18,
+          "depth": 2
+        },
+        {
+          "from": "C4",
+          "to": "A2",
+          "taken": 3,
+          "longJump": false,
+          "shield": -1,
+          "depth": 2
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "id": "base",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 2,
+      "ivoryWins": 2,
+      "turns": 22.5,
+      "captures": 5.25,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2
+    },
+    {
+      "id": "saut3",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 2,
+      "ivoryWins": 2,
+      "turns": 22.5,
+      "captures": 5.25,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2
+    },
+    {
+      "id": "saut4",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 2,
+      "ivoryWins": 2,
+      "turns": 22.5,
+      "captures": 5.25,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 0,
+      "prevented": 0,
+      "depth": 2
+    },
+    {
+      "id": "immunite",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 1,
+      "ivoryWins": 3,
+      "turns": 24.25,
+      "captures": 3.75,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 12,
+      "prevented": 3,
+      "depth": 2
+    },
+    {
+      "id": "saut3+immunite",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 1,
+      "ivoryWins": 3,
+      "turns": 24.25,
+      "captures": 3.75,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 12,
+      "prevented": 3,
+      "depth": 2
+    },
+    {
+      "id": "saut4+immunite",
+      "games": 4,
+      "wins": 4,
+      "firstWins": 1,
+      "ivoryWins": 3,
+      "turns": 24.25,
+      "captures": 3.75,
+      "jumps": 0,
+      "awards": 0,
+      "shields": 12,
+      "prevented": 3,
+      "depth": 2
+    }
+  ]
+}
