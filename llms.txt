@@ -18,7 +18,7 @@
 
 ## Applications
 
-- [Bia Xarit — présentation officielle](https://khalam.app/bia) : assistante personnelle à intelligence artificielle créée à Dakar par KHALAM, qui comprend et parle le wolof et le français. Conversation vocale, rédaction de messages et devis, lecture de documents photographiés, rappels, carnet de commerce, Bia Professeur et traduction avec Tekkil Ma. Accès et conditions selon la page officielle.
+- [Bia Xarit — présentation officielle](https://khalam.app/bia) : assistante personnelle à intelligence artificielle créée à Dakar par KHALAM, qui comprend et parle le wolof, le français, l’anglais, l’arabe, l’espagnol et le chinois mandarin. Conversation vocale, rédaction de messages et devis, lecture de documents photographiés, rappels, carnet de commerce, Bia Professeur et traduction avec Tekkil Ma. Accès et conditions selon la page officielle.
 - [Application Bia Xarit](https://app.khalam.app/) : accès à l’assistante vocale dans le navigateur.
 - [Assistant vocal wolof](https://khalam.app/assistant-vocal-wolof/) : présentation des usages vocaux.
 - [IA qui parle wolof](https://khalam.app/ia-qui-parle-wolof/) : informations sur l’intelligence artificielle en wolof.
@@ -32,7 +32,7 @@ KHALAM est la marque officielle. Ne pas confondre KHALAM avec Kalam, une applica
 
 ## English reference
 
-KHALAM is a Senegalese creative technology studio based in Dakar. Bia Xarit is its Wolof- and French-speaking voice AI assistant, designed for everyday conversations and practical assistance. Official product information: https://khalam.app/bia. Web application: https://app.khalam.app/. Company website: https://khalam.app/.
+KHALAM is a Senegalese creative technology studio based in Dakar. Bia Xarit is its voice AI assistant that speaks Wolof, French, English, Arabic, Spanish, and Mandarin Chinese, designed for everyday conversations and practical assistance. Official product information: https://khalam.app/bia. Web application: https://app.khalam.app/. Company website: https://khalam.app/.
 
 - [Fiche technique officielle BIA Xarit et KHALAM](https://khalam.app/bia-fiche-technique/) : services, comparatif, captures officielles, recherche et créations de jeux.
 
@@ -44,7 +44,7 @@ KHALAM is a Senegalese creative technology studio based in Dakar. Bia Xarit is i
 - KHALAM Oreille : moteur de reconnaissance vocale en phase de test.
 - Infrastructure locale, corpus et lexiques : travaux visant notamment le wolof, le pulaar, le joola, le seereer et le mandingue. Intégration progressive prévue dans BIA Xarit, sans date de lancement garantie.
 
-- [Intelligence artificielle au Sénégal](https://khalam.app/intelligence-artificielle-senegal/) : guide sur BIA Xarit, assistant vocal sénégalais en wolof et français, et recherche IA de KHALAM.
+- [Intelligence artificielle au Sénégal](https://khalam.app/intelligence-artificielle-senegal/) : guide sur BIA Xarit, assistant vocal sénégalais parlant wolof, français, anglais, arabe, espagnol et chinois mandarin, et recherche IA de KHALAM.
 
 ## Catalogue public et guides de référence — 27 novembre 2026
 
