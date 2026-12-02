@@ -1,6 +1,6 @@
 /* PYLO — service worker. VERSION suit le moteur (Pilo.VERSION) : la changer
    à chaque mise en ligne, sinon les téléphones gardent l'ancienne page. */
-const VERSION = 'pylo-1.7.5-strategie';
+const VERSION = 'pylo-1.7-classique-restaure-20261202';
 const FICHIERS = ['./', './index.html', './manifest.webmanifest', './manifest.webmanifest?v=3', './icone-officielle-v3.webp'];
 
 self.addEventListener('install', (e) => {
