@@ -233,7 +233,7 @@ function analyse(s,opts={}){const depth=opts.depth||2,beam=opts.beam||8,rng=opts
  const roots=legalMoves(s).map(move=>({move,next:apply(s,move,false)})).map(x=>({...x,value:evaluate(x.next,s.turn)})).sort((a,b)=>b.value-a.value);if(!roots.length)return null;let completed=roots.map(x=>({move:x.move,value:x.value})),reached=1;
  for(let d=1;d<=depth;d++){const result=[];for(const x of roots){const rep=seenKeys.filter(k=>k===key(x.next)).length;result.push({move:x.move,value:(d===1?x.value:search(x.next,d-1,s.turn,-Infinity,Infinity))-rep*85});if(timedOut)break;}if(!timedOut){completed=result.sort((a,b)=>b.value-a.value);reached=d;}else break;}
  const best=completed[0].value,ties=completed.filter(x=>Math.abs(x.value-best)<2),pick=ties[Math.floor(rng()*ties.length)];return {move:pick.move,value:pick.value,alternatives:completed.filter(x=>x!==pick).slice(0,2),depth:reached,nodes};}
-const api={VERSION:'1.7.6-strategie-sans-de',DIRS,REALMS,TYPES,owner,type,token,coord,square,zone,palace,enemyPalaces,inEnemy,sameEnemyRealm,kingStep,initial,legalMoves,rawMoves,moves:legalMoves,kingCapturable,stalemate,apply,control,outcome,key,attackedKings,threats,distances,evaluate,analyse};
+const api={VERSION:'1.7.7-mobilite-simple',DIRS,REALMS,TYPES,owner,type,token,coord,square,zone,palace,enemyPalaces,inEnemy,sameEnemyRealm,kingStep,initial,legalMoves,rawMoves,moves:legalMoves,kingCapturable,stalemate,apply,control,outcome,key,attackedKings,threats,distances,evaluate,analyse};
 if(typeof module!=='undefined')module.exports=api;else root.Pilo=api;
 })(typeof self!=='undefined'?self:globalThis);
 
