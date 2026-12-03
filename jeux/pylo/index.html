@@ -114,11 +114,47 @@ dialog{overflow:auto;overscroll-behavior:contain;max-height:calc(100dvh - 24px);
 
 .interaction-bar{height:auto}.interaction-bar>span{max-height:none}
 @media(min-width:761px) and (min-height:601px){.right-panel>.interaction-bar{flex-direction:column;align-items:stretch}.right-panel>.interaction-bar button{max-width:none!important}}
- .elite-disc{outline:2px solid #edc25c;outline-offset:2px}.elite-mark{position:absolute;top:0;right:0;color:#ffde77;background:#2f291a;border-radius:50%;font-size:clamp(10px,2vw,18px);line-height:1;padding:2px}.shield-disc{outline:3px solid #86d9ff;outline-offset:3px;box-shadow:0 0 12px #86d9ff!important}</style></head><body>
+ .elite-disc{outline:2px solid #edc25c;outline-offset:2px}.elite-mark{position:absolute;top:0;right:0;color:#ffde77;background:#2f291a;border-radius:50%;font-size:clamp(10px,2vw,18px);line-height:1;padding:2px}.shield-disc{outline:3px solid #86d9ff;outline-offset:3px;box-shadow:0 0 12px #86d9ff!important}
+/* Vue de jeu épurée : le plateau, les pièces et les commandes principales. */
+@media(min-width:761px){
+ .app-shell{max-width:1120px;padding-inline:16px}
+ .topbar{height:48px}
+ .tagline,.guide-panel,.right-panel,.commentary,.context-note,footer{display:none!important}
+ .arena{display:flex;justify-content:center;gap:0}
+ .board-column{width:min(900px,calc(100dvh - 170px),calc(100vw - 32px));max-width:none}
+ .mode-nav{margin:4px auto;gap:8px}
+ .mode-nav button{min-width:110px;padding:6px 12px}
+ .mode-nav small{display:none}
+ .welcome{display:none!important}
+ .interaction-bar{min-height:36px;padding:5px 8px;margin-bottom:4px}
+ .interaction-bar>span{font-size:12px;line-height:1.3}
+ .controls{justify-content:center;margin:6px 0}
+}
+@media(max-width:760px){
+ .tagline,.guide-panel,.right-panel,.commentary,.context-note,footer{display:none!important}
+ .arena{display:block}
+ .board-column{width:min(calc(100vw - 16px),calc(100dvh - 195px));max-width:560px;margin-inline:auto}
+ .mode-nav{margin:4px 0;gap:4px}
+ .mode-nav small{display:none}
+ .welcome{display:none!important}
+ .interaction-bar{min-height:34px;padding:4px 6px!important;margin-bottom:3px}
+ .interaction-bar>span{font-size:11px;line-height:1.25}
+ .interaction-bar button{font-size:10px;flex-basis:auto;padding:6px 8px!important}
+ .controls{justify-content:center;gap:5px;margin:5px 0}
+ .controls button,.controls .primary{padding:8px 10px;min-height:34px;font-size:11px}
+}
+@media(orientation:landscape) and (max-height:600px) and (min-width:550px){
+ .app-shell{max-width:1100px}
+ .arena{display:flex;justify-content:center}
+ .board-column{width:min(55vw,calc(100dvh - 120px));max-width:none}
+ .topbar{height:38px}
+ .mode-nav{margin:3px 0}
+}
+</style></head><body>
 <div class="app-shell"><header class="topbar"><a class="brand" href="#">PYLO<small>PAR KHALAM</small></a><p class="tagline">Deux rois à protéger.<br><strong>Deux palais à conquérir.</strong></p><div class="header-actions"><button id="sound" class="icon-button" aria-label="Activer ou désactiver les sons" title="Sons">♪</button><button id="shareButton" class="icon-button" aria-label="Partager Pylo" title="Partager">⤴</button><button id="settingsButton" class="icon-button" aria-label="Réglages">⚙</button><button id="helpButton" class="quiet-button">Les règles</button></div></header>
 <nav class="mode-nav" aria-label="Modes de jeu"><button data-mode="observe"><span>Observer</span><small>Partie commentée</small></button><button data-mode="ai" class="active"><span>Jouer</span><small>Contre l’ordinateur</small></button><button data-mode="local"><span>À deux</span><small>Sur le même écran</small></button><button data-mode="lesson"><span>Apprendre</span><small>Quatre leçons courtes</small></button></nav>
 <section class="welcome" id="welcome" hidden aria-label="Bienvenue dans PYLO"><span class="welcome-texte"><b>Première partie ?</b> <span class="welcome-long">Deux rois, deux palais. Pour prendre, on saute.</span></span><button class="primary" data-intro="lesson">Leçon 1</button><button data-intro="ai">Jouer aidé</button><button data-intro="observe" class="welcome-observer">Observer</button><button class="welcome-fermer" id="welcomeClose" aria-label="Fermer ce bandeau">×</button></section><section class="arena"><aside class="guide-panel"><div class="eyebrow">CHAQUE JETON A SON RÔLE</div><div id="pieceGuide"></div><div class="objective"><div class="eyebrow">LA MISSION</div><p>Amenez vos deux rois dans les <strong>deux palais adverses.</strong></p><p class="muted">Un roi capturé, et la partie est perdue.</p></div><button id="trapButton" class="text-button">Voir un piège en deux coups →</button><button id="lessonsButton" class="text-button">Choisir une leçon →</button></aside>
-<section class="board-column" aria-label="Partie de PYLO"><div class="interaction-bar" id="interactionBar" aria-live="polite"><span id="interactionText">À vous : touchez un jeton ivoire, puis une case éclairée.</span><button id="readyPiece" class="quiet-button">Voir un jeton jouable</button><button id="startPlaying" class="primary" hidden>Jouer une partie</button></div><div class="board-strip"><span id="campHaut"><i class="camp-dot ebony"></i> ÉBÈNE</span><span id="moveNumber">COUP 00</span><span class="mode-pill" id="matchScore" hidden></span><span class="mode-pill" id="modeLabel">OBSERVATION</span></div><div class="board-frame"><div class="board-engraving">PYLO <span>✦</span> KHALAM</div><div class="board" id="board" role="group" aria-label="Plateau PYLO de 64 cases"></div><div class="board-footer">SPIRITUALITÉ · AMOUR · SANTÉ · ARGENT</div></div><div class="board-strip"><span id="campBas"><i class="camp-dot ivory"></i> IVOIRE</span><span class="legend-inline">● Destination &nbsp; ⊙ Prise par saut</span></div>
+<section class="board-column" aria-label="Partie de PYLO"><div class="interaction-bar" id="interactionBar" aria-live="polite"><span id="interactionText">À vous : touchez un jeton ivoire, puis une case éclairée.</span><button id="readyPiece" class="quiet-button">Choisir un jeton jouable</button><button id="startPlaying" class="primary" hidden>Jouer une partie</button></div><div class="board-strip"><span id="campHaut"><i class="camp-dot ebony"></i> ÉBÈNE</span><span id="moveNumber">COUP 00</span><span class="mode-pill" id="matchScore" hidden></span><span class="mode-pill" id="modeLabel">OBSERVATION</span></div><div class="board-frame"><div class="board-engraving">PYLO <span>✦</span> KHALAM</div><div class="board" id="board" role="group" aria-label="Plateau PYLO de 64 cases"></div><div class="board-footer">SPIRITUALITÉ · AMOUR · SANTÉ · ARGENT</div></div><div class="board-strip"><span id="campBas"><i class="camp-dot ivory"></i> IVOIRE</span><span class="legend-inline">● Destination &nbsp; ⊙ Prise par saut</span></div>
 <div id="dangerLegend" class="danger-legend" hidden><span aria-hidden="true">!</span> Rouge : ce coup laisserait un roi capturable.</div><div id="lessonBar" class="lesson-bar" hidden><div id="lessonProgress"></div><div><strong id="lessonTitle"></strong><p id="lessonPrompt"></p></div></div>
 <div class="commentary" aria-live="polite"><span id="messageIcon">✦</span><div><strong id="messageTitle">Les deux royaumes</strong><p id="messageText">Les joueurs préparent leur conquête.</p></div></div>
 <div class="controls"><button id="play" class="primary">Ⅱ Pause</button><button id="back" title="Revoir le coup précédent">← Revoir</button><button id="step">Un coup →</button><button id="restart" aria-label="Recommencer la partie" title="Recommencer">Recommencer</button><label id="paceLabel">Rythme<select id="pace"><option value="5000">Lent</option><option value="2700" selected>Commenté</option><option value="850">Rapide</option></select></label></div><p id="contextNote" class="context-note"></p><div id="resultActions" class="result-actions" hidden><button id="rematch" class="primary">Revanche</button><button id="reviewEnd">Revoir le moment décisif</button><button id="shareResult">Partager le résultat</button><button id="nextLesson" hidden>Leçon suivante →</button></div></section>
@@ -453,7 +489,7 @@ function chooseSquare(i){
  const decision=I.resolve(g.state,g,i);g.inputNotice=null;
  if(decision.kind==='move'){g.paused=false;propose(decision.move);return;}
  if(decision.kind==='select'||decision.kind==='blocked'){
-  g.paused=false;g.selected=decision.from;const v=g.state.b[i],name=pieceName(v,i,g.state);
+  g.paused=false;if(decision.kind==='blocked'){const legal=E.legalMoves(g.state),suggestion=legal.find(m=>E.type(m.piece)===0)||legal[0];if(suggestion){g.selected=suggestion.from;g.inputNotice='Un jeton jouable est sélectionné. Choisissez une case éclairée.';render();return;}const fin=E.stalemate(g.state);if(fin)endGame(fin);else{g.selected=null;g.inputNotice='Aucun déplacement ne protège les deux rois.';render();}return;}g.selected=decision.from;const v=g.state.b[i],name=pieceName(v,i,g.state);
   $('analysisTitle').textContent=name;$('analysisText').textContent=E.TYPES[E.type(v)].rule;
   const text=decision.kind==='blocked'&&E.type(v)===1&&g.state.ply<3?'Ce Garde est derrière votre roi. Avancez le roi pour libérer sa colonne, ou choisissez un Sauteur.':decision.text;
   if(decision.kind==='blocked')g.inputNotice=text;say(decision.kind==='blocked'?name+' bloqué':name+' sélectionné',text);render();return;
