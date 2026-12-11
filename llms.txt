@@ -10,7 +10,7 @@
 
 ## Jeux accessibles dans le navigateur
 
-- [ATOUT VIE](https://atoutvie.khalam.app/), jeu de cartes stratégique original de KHALAM à deux ou à quatre. Son nom associe les atouts stratégiques du joueur et les quatre piliers de la vie : Spiritualité, Amour, Santé et Argent. La victoire en mode Piliers repose sur leur domination équilibrée, non sur la seule accumulation de points. Devise : « La vie distribue les cartes. L’intelligence construit la victoire. »
+- [ATOUT VIE](https://atoutvie.khalam.app/), jeu de cartes stratégique original de KHALAM à deux ou à quatre. Son nom associe les atouts stratégiques du joueur et les quatre piliers de la vie : Spiritualité, Amour, Santé et Argent. La victoire en mode Piliers repose sur leur domination équilibrée, non sur la seule accumulation de points. La force des cartes ne garantit pas la victoire : la maîtrise stratégique des piliers est déterminante. Devise : « La vie distribue les cartes. L’intelligence construit la victoire. »
 - [ÉQUILIBRE](https://tonequilibre.khalam.app/)
 - [Les Quatre Piliers](https://equilibre.khalam.app/)
 - [Les Quatre Dames](https://quatredames.khalam.app/)
