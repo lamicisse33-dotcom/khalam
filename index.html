@@ -1650,5 +1650,36 @@ if ("serviceWorker" in navigator){
   });
 }
 </script>
-<nav aria-label="Présentation internationale de KHALAM" style="text-align:center;padding:12px 16px;font:14px/1.8 system-ui,sans-serif">KHALAM IA — International : <a lang="fr" hreflang="fr" href="https://khalam.app/khalam-ia/">Français</a> · <a lang="en" hreflang="en" href="https://khalam.app/en/khalam-ai/">English</a> · <a lang="zh-Hans" hreflang="zh-Hans" href="https://khalam.app/zh/khalam-ai/">简体中文</a> · <a lang="ar" hreflang="ar" href="https://khalam.app/ar/khalam-ai/">العربية</a> · <a lang="ru" hreflang="ru" href="https://khalam.app/ru/khalam-ai/">Русский</a> · <a lang="ko" hreflang="ko" href="https://khalam.app/ko/khalam-ai/">한국어</a> · <a lang="es" hreflang="es" href="https://khalam.app/es/khalam-ai/">Español</a></nav></body>
+<nav aria-label="Présentation internationale de KHALAM" style="text-align:center;padding:12px 16px;font:14px/1.8 system-ui,sans-serif">KHALAM IA — International : <a lang="fr" hreflang="fr" href="https://khalam.app/khalam-ia/">Français</a> · <a lang="en" hreflang="en" href="https://khalam.app/en/khalam-ai/">English</a> · <a lang="zh-Hans" hreflang="zh-Hans" href="https://khalam.app/zh/khalam-ai/">简体中文</a> · <a lang="ar" hreflang="ar" href="https://khalam.app/ar/khalam-ai/">العربية</a> · <a lang="ru" hreflang="ru" href="https://khalam.app/ru/khalam-ai/">Русский</a> · <a lang="ko" hreflang="ko" href="https://khalam.app/ko/khalam-ai/">한국어</a> · <a lang="es" hreflang="es" href="https://khalam.app/es/khalam-ai/">Español</a></nav><script id="bia-scroll-bridge">
+/* Navigation vocale BIA : uniquement le défilement de cette page publique. */
+(function(){
+  "use strict";
+  if(window.parent===window)return;
+  var parents=["https://app.khalam.app","https://bia.khalam.app"];
+  var actif=null,dernier=null;
+  window.addEventListener("message",function(e){
+    var m=e.data;
+    if(e.source!==window.parent||parents.indexOf(e.origin)<0||!m||m.type!=="khalam:bia:scroll"||typeof m.id!=="string"||!/^[-a-f0-9]{16,64}$/i.test(m.id)||["bas","haut","debut","fin"].indexOf(m.direction)<0)return;
+    if(actif===m.id)return;
+    if(dernier&&dernier.id===m.id){window.parent.postMessage(dernier,e.origin);return;}
+    actif=m.id;
+    var id=m.id,origine=e.origin,root=document.scrollingElement||document.documentElement;
+    var avant=root.scrollTop,max=Math.max(0,root.scrollHeight-root.clientHeight);
+    var pas=Math.max(120,Math.round(root.clientHeight*.75));
+    var cible=Math.min(max,Math.max(0,m.direction==="debut"?0:m.direction==="fin"?max:avant+(m.direction==="bas"?pas:-pas)));
+    var fin=Date.now()+1550;
+    function repondre(){
+      if(actif!==id)return;
+      var apres=root.scrollTop;
+      if(Math.abs(apres-cible)>2&&Date.now()<fin){window.setTimeout(repondre,75);return;}
+      dernier={type:"khalam:bia:scroll-result",id:id,changed:Math.abs(apres-avant)>1,limit:Math.abs(apres-cible)<=2&&(cible<=1||cible>=max-1)};
+      window.parent.postMessage(dernier,origine);
+      actif=null;
+    }
+    root.scrollTo({top:cible,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
+    window.setTimeout(repondre,75);
+  });
+})();
+</script>
+</body>
 </html>
