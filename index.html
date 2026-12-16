@@ -1659,7 +1659,9 @@ if ("serviceWorker" in navigator){
   var actif=null,dernier=null;
   window.addEventListener("message",function(e){
     var m=e.data;
-    if(e.source!==window.parent||parents.indexOf(e.origin)<0||!m||m.type!=="khalam:bia:scroll"||typeof m.id!=="string"||!/^[-a-f0-9]{16,64}$/i.test(m.id)||["bas","haut","debut","fin"].indexOf(m.direction)<0)return;
+    if(e.source!==window.parent||parents.indexOf(e.origin)<0||!m||typeof m.id!=="string"||!/^[-a-f0-9]{16,64}$/i.test(m.id))return;
+    if(m.type==="khalam:bia:ping"){window.parent.postMessage({type:"khalam:bia:pong",id:m.id,revision:3},e.origin);return;}
+    if(m.type!=="khalam:bia:scroll"||["bas","haut","debut","fin"].indexOf(m.direction)<0)return;
     if(actif===m.id)return;
     if(dernier&&dernier.id===m.id){window.parent.postMessage(dernier,e.origin);return;}
     actif=m.id;
