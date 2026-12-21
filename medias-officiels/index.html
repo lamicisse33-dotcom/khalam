@@ -101,6 +101,66 @@ footer{border-top:1px solid #dce7f4;color:#61758e;font-size:12px}
  .gallery:not(.atout-cards-grid) .picture{height:245px;min-height:245px}
 }
 </style>
+
+<style id="non-card-gallery-unification">
+/* Harmonisation des présentations BIA, Studio et Jeux uniquement.
+   La section #atout-vie-cartes et ses cartes restent hors de ces règles. */
+#bia-visuels, #studio, #jeux{margin:34px 0 52px}
+#bia-visuels .category-title, #studio .category-title, #jeux .category-title{
+  margin:0 0 18px;color:#102e50;font-size:clamp(24px,3vw,30px);line-height:1.25;
+  padding-bottom:12px;border-bottom:1px solid #d7e4f1
+}
+#jeux>.lead{max-width:850px;margin:0 0 20px;color:#405b78;font-size:16px;line-height:1.75}
+#bia-visuels .gallery, #studio .gallery, #jeux .gallery{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;
+  align-items:stretch;margin:20px 0 0
+}
+#bia-visuels .gallery .item, #studio .gallery .item, #jeux .gallery .item{
+  display:flex;flex-direction:column;min-width:0;height:100%;
+  border:1px solid #d3e0ed;border-radius:18px;background:#fff;
+  box-shadow:0 8px 24px rgba(20,55,90,.08);overflow:hidden
+}
+#bia-visuels .gallery .picture, #studio .gallery .picture, #jeux .gallery .picture{
+  display:flex;align-items:center;justify-content:center;width:100%;
+  height:260px;min-height:260px;flex:none;padding:18px;
+  background:linear-gradient(145deg,#edf4fb,#f8fbff);border-bottom:1px solid #e1eaf3
+}
+#bia-visuels .gallery .picture img, #studio .gallery .picture img, #jeux .gallery .picture img{
+  display:block;width:auto;height:auto;max-width:100%;max-height:100%;
+  object-fit:contain;object-position:center;border-radius:8px
+}
+#bia-visuels .gallery .item figcaption, #studio .gallery .item figcaption, #jeux .gallery .item figcaption{
+  display:flex;flex:1;flex-direction:column;gap:12px;min-width:0;padding:20px
+}
+#bia-visuels .gallery .item figcaption .label, #studio .gallery .item figcaption .label, #jeux .gallery .item figcaption .label{
+  color:#075ba9;font-size:11px;line-height:1.5;font-weight:800;letter-spacing:.04em
+}
+#bia-visuels .gallery .item figcaption h2, #studio .gallery .item figcaption h2, #jeux .gallery .item figcaption h2{
+  margin:0;color:#102e50;font-size:20px;line-height:1.35;overflow-wrap:anywhere
+}
+#bia-visuels .gallery .item figcaption p, #studio .gallery .item figcaption p, #jeux .gallery .item figcaption p{
+  margin:0;color:#304b68;font-size:14px;line-height:1.75
+}
+#bia-visuels .gallery .item figcaption .image-caption, #studio .gallery .item figcaption .image-caption, #jeux .gallery .item figcaption .image-caption{
+  color:#526b84;font-size:13px;line-height:1.65;font-style:italic
+}
+#bia-visuels .gallery .item figcaption .rights-per-item, #studio .gallery .item figcaption .rights-per-item, #jeux .gallery .item figcaption .rights-per-item{
+  margin-top:auto;padding:11px 12px;color:#62491f;font-size:12px;line-height:1.6
+}
+#bia-visuels .gallery .item .textlink, #studio .gallery .item .textlink, #jeux .gallery .item .textlink{
+  display:inline-flex;align-items:center;margin-top:auto;padding:10px 0 0;
+  color:#0759a8;font-size:14px;font-weight:800;line-height:1.5
+}
+@media(max-width:900px){
+  #bia-visuels .gallery, #studio .gallery, #jeux .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+}
+@media(max-width:600px){
+  #bia-visuels, #studio, #jeux{margin:28px 0 40px}
+  #bia-visuels .gallery, #studio .gallery, #jeux .gallery{grid-template-columns:minmax(0,1fr);gap:17px}
+  #bia-visuels .gallery .picture, #studio .gallery .picture, #jeux .gallery .picture{height:250px;min-height:250px}
+  #bia-visuels .gallery .item figcaption, #studio .gallery .item figcaption, #jeux .gallery .item figcaption{padding:18px}
+}
+</style>
 </head><body><header><a href="https://khalam.app/bia" class="brand" style="text-decoration:none">KHALAM · MÉDIATHÈQUE OFFICIELLE</a></header>
 <main><section class="hero">
 <p class="eyebrow">Images officielles · Studio KHALAM · Dakar, Sénégal</p>
