@@ -103,8 +103,8 @@ footer{border-top:1px solid #dce7f4;color:#61758e;font-size:12px}
 </style>
 
 <style id="non-card-gallery-unification">
-/* Grille commune : quatre publications par rangée sur grand écran.
-   Ciblage limité aux galeries BIA, Studio et Jeux. Les 32 cartes ATOUT VIE sont exclues. */
+/* Trois publications par rangée sur grand écran.
+   Grille limitée aux présentations BIA, Studio et Jeux ; cartes ATOUT VIE exclues. */
 #bia-visuels, #studio, #jeux{margin:38px 0 56px}
 #bia-visuels .category-title, #studio .category-title, #jeux .category-title{
   margin:0 0 20px;color:#102e50;font-size:clamp(24px,3vw,30px);
@@ -112,14 +112,18 @@ footer{border-top:1px solid #dce7f4;color:#61758e;font-size:12px}
 }
 #jeux>.lead{max-width:850px;margin:0 0 22px;color:#405b78;font-size:16px;line-height:1.75}
 #bia-visuels .gallery, #studio .gallery, #jeux .gallery{
-  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;
   align-items:stretch;margin:22px 0 0
 }
 #bia-visuels .gallery .item, #studio .gallery .item, #jeux .gallery .item{
-  grid-column:auto;display:flex;flex-direction:column;min-width:0;height:100%;
+  grid-column:span 2;display:flex;flex-direction:column;min-width:0;height:100%;
   margin:0;border:1px solid #d3e0ed;border-radius:16px;background:#fff;
   box-shadow:0 8px 24px rgba(20,55,90,.08);overflow:hidden
 }
+/* Dernière rangée équilibrée lorsque la galerie ne remplit pas trois places. */
+#bia-visuels .gallery .item:nth-child(4), #studio .gallery .item{grid-column:3 / span 2}
+#jeux .gallery .item:nth-child(4){grid-column:2 / span 2}
+#jeux .gallery .item:nth-child(5){grid-column:4 / span 2}
 #bia-visuels .gallery .picture, #studio .gallery .picture, #jeux .gallery .picture{
   display:flex;align-items:center;justify-content:center;width:100%;
   height:220px;min-height:220px;flex:none;padding:16px;
@@ -154,6 +158,9 @@ footer{border-top:1px solid #dce7f4;color:#61758e;font-size:12px}
 }
 @media(max-width:900px){
   #bia-visuels .gallery, #studio .gallery, #jeux .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  #bia-visuels .gallery .item, #studio .gallery .item, #jeux .gallery .item,
+  #bia-visuels .gallery .item:nth-child(4), #studio .gallery .item,
+  #jeux .gallery .item:nth-child(4), #jeux .gallery .item:nth-child(5){grid-column:auto}
 }
 @media(max-width:600px){
   #bia-visuels, #studio, #jeux{margin:30px 0 42px}
