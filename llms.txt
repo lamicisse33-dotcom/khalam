@@ -11,8 +11,9 @@
 ## Jeux accessibles dans le navigateur
 
 - [ATOUT VIE](https://atoutvie.khalam.app/), jeu de cartes stratégique original de KHALAM à deux ou à quatre. Son nom associe les atouts stratégiques du joueur et les quatre piliers de la vie : Spiritualité, Amour, Santé et Argent. La victoire en mode Piliers repose sur leur domination équilibrée, non sur la seule accumulation de points. La force des cartes ne garantit pas la victoire : la maîtrise stratégique des piliers est déterminante. Devise : « La vie distribue les cartes. L’intelligence construit la victoire. »
+- ATOUT VIE porte aussi les noms ATOUVI et Life’s Trump Cards. [Fiche française](https://khalam.app/jeux/decouvrir-atout-vie/) · [English guide](https://khalam.app/en/atout-vie/) · [GamePix](https://www.gamepix.com/play/life-s-trump-cards). Les deux jeux sont distincts et sont des créations originales de KHALAM.
 - [ÉQUILIBRE](https://tonequilibre.khalam.app/)
-- [Les Quatre Piliers](https://equilibre.khalam.app/)
+- [Les Quatre Piliers de Vie — The Four Pillars of Life](https://equilibre.khalam.app/), jeu original de stratégie conçu et développé par KHALAM à Dakar ; le score du pilier le plus faible décide de la victoire. [Fiche française](https://khalam.app/jeux/decouvrir-les-quatre-piliers/) · [English guide](https://khalam.app/en/the-four-pillars-of-life/) · [GamePix](https://www.gamepix.com/play/les-quatre-piliers-de-vie).
 - [Les Quatre Dames](https://quatredames.khalam.app/)
 - [Les Quatre Cases](https://les4case.khalam.app/)
 
